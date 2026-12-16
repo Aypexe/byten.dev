@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michael — byten.dev</title>
+  <meta name="description" content="Michael — software engineer. Forward Deployed Engineer at MongoDB.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23111'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='ui-monospace,monospace' font-size='18' fill='%23fff'>b</text></svg>">
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --fg: #1c1917;
+      --muted: #78716c;
+      --rule: #e7e5e4;
+      --accent: #0f766e;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0a09;
+        --fg: #e7e5e4;
+        --muted: #a8a29e;
+        --rule: #292524;
+        --accent: #5eead4;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--bg); color: var(--fg); }
+    body {
+      font: 17px/1.6 var(--sans);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1.5rem;
+    }
+    main { width: 100%; max-width: 34rem; }
+    .domain {
+      font: 0.85rem var(--mono);
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    .domain span { color: var(--accent); }
+    h1 {
+      font-size: 2.25rem;
+      line-height: 1.15;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      margin: 0.75rem 0 0.5rem;
+    }
+    .role { color: var(--muted); }
+    p.about { margin-top: 1.5rem; }
+    hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0 1.25rem; }
+    nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    nav a {
+      font: 0.95rem var(--mono);
+      color: var(--fg);
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 1px;
+      transition: color .15s, border-color .15s;
+    }
+    nav a:hover, nav a:focus-visible { color: var(--accent); border-color: var(--accent); outline: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="domain"><span>~/</span>byten.dev</div>
+    <h1>Michael</h1>
+    <div class="role">Senior Forward Deployed Engineer at MongoDB</div>
+
+    <p class="about">
+      Hi, I'm Michael! More updates to follow...
+    </p>
+
+    <hr>
+
+    <nav aria-label="Links">
+      <ul>
+        <li><a href="https://github.com/YOUR_GITHUB">github</a></li>
+        <li><a href="https://www.linkedin.com/in/YOUR_LINKEDIN">linkedin</a></li>
+        <li><a href="mailto:YOU@byten.dev">email</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>
