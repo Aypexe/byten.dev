@@ -72,10 +72,6 @@ h1 {
   letter-spacing: -0.015em;
 }
 
-.name {
-    font: 0.9375rem var(--sans);
-}
-
 .about {
   margin: 1.25rem 0 0;
 }
